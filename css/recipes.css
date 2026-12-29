@@ -1,0 +1,89 @@
+/* Recipes share the Landing Page theme's type, colors and Bootstrap grid. */
+#recipes {
+    scroll-margin-top: 50px;
+}
+.recipe-preview {
+    margin-top: 28px;
+    padding-bottom: 20px;
+}
+.recipe-preview h3 {
+    margin-top: 0;
+}
+.recipe-thumbnail {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    border-radius: 4px;
+}
+.recipe-page {
+    padding-top: 50px;
+}
+.recipe-intro-row {
+    margin-top: 20px;
+}
+.recipe-intro h1 {
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+.recipe-kicker {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+.recipe-facts {
+    margin-top: 24px;
+}
+.recipe-facts li {
+    border-right: 1px solid #e7e7e7;
+    margin-right: 6px;
+    padding-right: 10px;
+}
+.recipe-facts li:last-child {
+    border-right: none;
+}
+.recipe-illustration {
+    width: 100%;
+    height: auto;
+    max-width: 380px;
+    margin: 0 auto;
+    border-radius: 4px;
+}
+.recipe-ingredients li {
+    border-bottom: 1px solid #e7e7e7;
+    padding: 10px 0;
+}
+.recipe-method {
+    padding-left: 24px;
+}
+.recipe-method li {
+    padding-left: 6px;
+    margin-bottom: 15px;
+}
+.recipe-tip {
+    margin-top: 28px;
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+@media (max-width: 767px) {
+    .recipe-preview h3 {
+        margin-top: 20px;
+    }
+    .recipe-intro h1 {
+        font-size: 36px;
+    }
+    .recipe-illustration {
+        margin-top: 20px;
+    }
+    .recipe-body section + section {
+        margin-top: 30px;
+    }
+}
+@media print {
+    .recipe-page {
+        padding-top: 0;
+    }
+    .recipe-back, .recipe-illustration, footer {
+        display: none;
+    }
+}

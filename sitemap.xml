@@ -13,4 +13,10 @@ permalink: /sitemap.xml
     <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
   </url>
   {% endfor %}
+  {% assign recipes = site.pages | where: 'section', 'recipes' %}
+  {% for recipe in recipes %}
+  <url>
+    <loc>{{ recipe.url | absolute_url }}</loc>
+  </url>
+  {% endfor %}
 </urlset>

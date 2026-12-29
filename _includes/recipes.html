@@ -1,0 +1,26 @@
+{% assign recipes = site.pages | where: 'section', 'recipes' | sort: 'title' %}
+{% if recipes.size > 0 %}
+<section id="recipes" class="content-section-b" aria-labelledby="recipes-heading">
+    <div class="container">
+        <hr class="section-heading-spacer">
+        <div class="clearfix"></div>
+        <h2 id="recipes-heading" class="section-heading">From the Kitchen</h2>
+        <p class="lead">A collection of recipes and occasional kitchen experiments.</p>
+        {% for recipe in recipes %}
+        <article class="row recipe-preview">
+            <div class="col-sm-4">
+                <a href="{{ recipe.url | relative_url }}" aria-label="Read {{ recipe.title | escape }}">
+                    <img class="img-responsive recipe-thumbnail" src="{{ recipe.image | relative_url }}" alt="" width="420" height="360">
+                </a>
+            </div>
+            <div class="col-sm-8">
+                <h3><a href="{{ recipe.url | relative_url }}">{{ recipe.title | escape }}</a></h3>
+                <p class="lead">{{ recipe.summary | escape }}</p>
+                <p class="text-muted">{{ recipe.recipe_summary | escape }}</p>
+                <a class="btn btn-default" href="{{ recipe.url | relative_url }}">View recipe <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}

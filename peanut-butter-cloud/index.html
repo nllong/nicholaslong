@@ -1,62 +1,59 @@
 ---
-layout: null
+layout: recipe
+title: Peanut Butter Cloud
+description: A creamy, nutty, savory snack with cottage cheese, peanut butter and everything bagel seasoning.
 permalink: /peanut-butter-cloud/
+section: recipes
+image: /img/peanut-butter-cloud.svg
+summary: Creamy cottage cheese, a ribbon of peanut butter, and a savory sprinkle of everything bagel seasoning.
+recipe_summary: 2 minutes · 3 ingredients · No cooking
 ---
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Peanut Butter Cloud | Nicholas Long</title>
-  <meta name="description" content="A creamy, nutty, savory snack with cottage cheese, peanut butter and everything bagel seasoning. Three ingredients, two minutes.">
-  <link rel="canonical" href="https://nicholaslong.org/peanut-butter-cloud/">
-  <link rel="icon" href="/img/favicon.ico">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Peanut Butter Cloud">
-  <meta property="og:description" content="Three ingredients. Two minutes. A surprisingly good snack.">
-  <meta property="og:url" content="https://nicholaslong.org/peanut-butter-cloud/">
-  <style>
-    :root { color-scheme: light; --ink: #393126; --muted: #74624f; --cream: #fffaf0; --gold: #b66b29; --line: #e9d7bd; }
-    * { box-sizing: border-box; }
-    body { margin: 0; color: var(--ink); background: var(--cream); font: 17px/1.65 system-ui, -apple-system, sans-serif; }
-    a { color: #8a4817; text-underline-offset: .2em; }
-    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
-    .wrap { max-width: 1050px; padding: 0 28px; margin: auto; }
-    header { border-bottom: 1px solid var(--line); }
-    header .wrap { display: flex; align-items: center; justify-content: space-between; padding-block: 20px; }
-    .brand { color: var(--ink); font-weight: 650; text-decoration: none; }
-    .kicker { color: #89501f; font-size: 12px; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
-    .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 42px; align-items: center; padding: 60px 0 45px; }
-    h1, h2 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.08; letter-spacing: -.035em; }
-    h1 { font-size: clamp(53px, 7vw, 88px); margin: 12px 0 20px; }
-    h1 span { display: block; color: #a45e25; }
-    .lede { max-width: 30em; font-size: 19px; color: var(--muted); }
-    .facts { display: flex; flex-wrap: wrap; gap: 18px; padding: 0; margin: 26px 0 0; list-style: none; }
-    .facts li { border: 1px solid var(--line); padding: 4px 12px; border-radius: 999px; font-size: 14px; }
-    .art { background: #f1dfbf; border-radius: 44% 44% 20px 20px; overflow: hidden; }
-    .art svg { width: 100%; height: auto; display: block; }
-    .recipe { border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1.35fr; gap: 48px; padding: 36px 0 38px; }
-    h2 { font-size: 35px; margin: 0 0 18px; }
-    .ingredients { padding: 0; list-style: none; margin: 0; }
-    .ingredients li { padding: 12px 0; border-bottom: 1px solid var(--line); }
-    .ingredients strong { display: block; color: #99501a; font-size: 14px; }
-    ol { padding-left: 23px; margin: 0; }
-    ol li { padding: 0 0 14px 8px; }
-    ol li::marker { color: #99501a; font-weight: 750; }
-    .tip { background: #f4e7d1; padding: 18px 24px; border-left: 4px solid var(--gold); border-radius: 0 10px 10px 0; margin-bottom: 42px; }
-    .tip p { margin: 0; }
-    .note { font-size: 14px; color: var(--muted); }
-    footer { padding: 20px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-    @media (max-width: 680px) {
-      .wrap { padding-inline: 20px; }
-      .hero, .recipe { grid-template-columns: 1fr; gap: 28px; }
-      .hero { padding-top: 36px; }
-      .art { max-width: 440px; }
-      .recipe { padding-top: 30px; }
-    }
-    @media print { header, footer, .art { display: none; } body { background: white; } .hero, .recipe { display: block; padding: 12px 0; } h1 { font-size: 44px; } }
-  </style>
-  <script type="application/ld+json">
+<div class="content-section-a recipe-intro">
+    <div class="container">
+        <a href="{{ '/' | relative_url }}#recipes" class="recipe-back"><i class="fa fa-angle-left" aria-hidden="true"></i> All recipes</a>
+        <div class="row recipe-intro-row">
+            <div class="col-sm-7">
+                <hr class="section-heading-spacer">
+                <div class="clearfix"></div>
+                <p class="text-muted recipe-kicker">From the Kitchen</p>
+                <h1>{{ page.title }}</h1>
+                <p class="lead">{{ page.summary }} It sounds a little strange. That's part of the fun.</p>
+                <ul class="list-inline recipe-facts" aria-label="Recipe details">
+                    <li>2 minutes</li><li>3 ingredients</li><li>1 serving</li><li>No cooking</li>
+                </ul>
+            </div>
+            <div class="col-sm-5">
+                <img class="img-responsive recipe-illustration" src="{{ page.image | relative_url }}" width="420" height="360" alt="Illustration of a bowl of cottage cheese with peanut butter swirls and everything bagel seeds">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="content-section-b">
+    <div class="container recipe-body">
+        <div class="row">
+            <section class="col-sm-5" aria-labelledby="ingredients-heading">
+                <h2 id="ingredients-heading" class="section-heading">Ingredients</h2>
+                <ul class="list-unstyled recipe-ingredients lead">
+                    <li><strong>½ cup</strong> cottage cheese</li>
+                    <li><strong>1 tablespoon</strong> peanut butter</li>
+                    <li><strong>¼ teaspoon, or to taste</strong> everything bagel seasoning</li>
+                </ul>
+                <p class="text-muted">These are suggested starting amounts. Adjust to your taste.</p>
+            </section>
+            <section class="col-sm-7" aria-labelledby="method-heading">
+                <h2 id="method-heading" class="section-heading">Make the cloud</h2>
+                <ol class="lead recipe-method">
+                    <li>Spoon the cottage cheese into a small bowl.</li>
+                    <li>Add peanut butter and gently fold it through the cottage cheese until creamy, leaving a few swirls if you like.</li>
+                    <li>Finish with everything bagel seasoning and dig in.</li>
+                </ol>
+                <p class="text-muted">Contains milk and peanuts; everything bagel seasoning typically contains sesame.</p>
+            </section>
+        </div>
+        <aside class="well recipe-tip"><strong>Cloud tip:</strong> Whip the cottage cheese first for an extra-smooth version. Try the original before judging the combination.</aside>
+    </div>
+</div>
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
@@ -79,74 +76,3 @@ permalink: /peanut-butter-cloud/
     ]
   }
   </script>
-</head>
-<body>
-  <header><div class="wrap"><a class="brand" href="/">Nicholas Long</a><span class="kicker">Kitchen experiments</span></div></header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="recipe-name">
-      <div>
-        <div class="kicker">An unexpectedly good snack</div>
-        <h1 id="recipe-name">Peanut Butter <span>Cloud</span></h1>
-        <p class="lede">Creamy cottage cheese, a ribbon of peanut butter, and a savory sprinkle of everything bagel seasoning. It sounds a little strange. That's part of the fun.</p>
-        <ul class="facts" aria-label="Recipe details"><li>2 minutes</li><li>3 ingredients</li><li>1 serving</li><li>No cooking</li></ul>
-      </div>
-      <div class="art">
-        <svg viewBox="0 0 420 360" role="img" aria-label="Illustration of a bowl of cottage cheese with peanut butter swirls and everything bagel seeds">
-          <defs>
-            <radialGradient id="surface"><stop stop-color="#fcf3dc"/><stop offset="1" stop-color="#eed6a9"/></radialGradient>
-            <radialGradient id="bowl"><stop stop-color="#f8f7ec"/><stop offset="1" stop-color="#d9d4c1"/></radialGradient>
-            <radialGradient id="cloud"><stop stop-color="#fffef7"/><stop offset="1" stop-color="#e8dfcd"/></radialGradient>
-          </defs>
-          <rect width="420" height="360" fill="url(#surface)"/>
-          <ellipse cx="210" cy="296" rx="155" ry="21" fill="#8c693e" opacity=".15"/>
-          <path d="M48 169 Q60 297 210 299 Q360 297 372 169 Z" fill="url(#bowl)" stroke="#cec6b2" stroke-width="2"/>
-          <ellipse cx="210" cy="166" rx="162" ry="96" fill="#fffdf2" stroke="#c9c0a9" stroke-width="2"/>
-          <ellipse cx="210" cy="166" rx="143" ry="77" fill="#ded4bd"/>
-          <g fill="url(#cloud)" stroke="#e9e0ce" stroke-width="1.5">
-            <ellipse cx="133" cy="144" rx="51" ry="29"/><ellipse cx="184" cy="128" rx="55" ry="34"/>
-            <ellipse cx="249" cy="131" rx="65" ry="32"/><ellipse cx="295" cy="161" rx="49" ry="33"/>
-            <ellipse cx="123" cy="177" rx="48" ry="34"/><ellipse cx="183" cy="178" rx="61" ry="42"/>
-            <ellipse cx="243" cy="184" rx="59" ry="40"/><ellipse cx="288" cy="195" rx="39" ry="26"/>
-            <ellipse cx="191" cy="208" rx="49" ry="27"/>
-          </g>
-          <path d="M112 151 C151 99 270 117 275 146 C275 179 152 147 147 182 C142 215 241 231 288 186" fill="none" stroke="#b77a37" stroke-width="15" stroke-linecap="round"/>
-          <path d="M122 148 C163 112 252 127 263 144 M158 184 C164 207 237 220 277 189" fill="none" stroke="#d79b56" stroke-width="4" stroke-linecap="round"/>
-          <g fill="#363126">
-            <ellipse cx="147" cy="125" rx="2.5" ry="5" transform="rotate(-30 147 125)"/><ellipse cx="229" cy="151" rx="2.5" ry="5" transform="rotate(35 229 151)"/>
-            <ellipse cx="198" cy="193" rx="2.5" ry="5" transform="rotate(62 198 193)"/><ellipse cx="294" cy="170" rx="2.5" ry="5" transform="rotate(-22 294 170)"/>
-            <ellipse cx="103" cy="170" rx="2.5" ry="5"/><ellipse cx="257" cy="213" rx="2.5" ry="5" transform="rotate(70 257 213)"/>
-          </g>
-          <g fill="#ac8d53" stroke="#fff5d9" stroke-width="1">
-            <ellipse cx="190" cy="108" rx="3" ry="6" transform="rotate(45 190 108)"/><ellipse cx="283" cy="132" rx="3" ry="6" transform="rotate(-36 283 132)"/>
-            <ellipse cx="174" cy="158" rx="3" ry="6" transform="rotate(65 174 158)"/><ellipse cx="241" cy="187" rx="3" ry="6" transform="rotate(-45 241 187)"/>
-            <ellipse cx="134" cy="202" rx="3" ry="6" transform="rotate(60 134 202)"/><ellipse cx="218" cy="225" rx="3" ry="6" transform="rotate(-25 218 225)"/>
-            <ellipse cx="318" cy="188" rx="3" ry="6" transform="rotate(35 318 188)"/>
-          </g>
-        </svg>
-      </div>
-    </section>
-    <section class="recipe" aria-label="Recipe">
-      <div>
-        <h2>Ingredients</h2>
-        <ul class="ingredients">
-          <li><strong>½ cup</strong> Cottage cheese</li>
-          <li><strong>1 tablespoon</strong> Peanut butter</li>
-          <li><strong>¼ teaspoon, or to taste</strong> Everything bagel seasoning</li>
-        </ul>
-        <p class="note">These are suggested starting amounts. Adjust to your taste.</p>
-      </div>
-      <div>
-        <h2>Make the cloud</h2>
-        <ol>
-          <li>Spoon the cottage cheese into a small bowl.</li>
-          <li>Add peanut butter and gently fold it through the cottage cheese until creamy, leaving a few swirls if you like.</li>
-          <li>Finish with everything bagel seasoning and dig in.</li>
-        </ol>
-        <p class="note">Contains milk and peanuts; everything bagel seasoning typically contains sesame.</p>
-      </div>
-    </section>
-    <aside class="tip"><p><strong>Cloud tip:</strong> Whip the cottage cheese first for an extra-smooth version. Try the original before judging the combination.</p></aside>
-  </main>
-  <footer><div class="wrap">A Nicholas Long kitchen experiment · <a href="/">Back to home</a></div></footer>
-</body>
-</html>
